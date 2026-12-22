@@ -1,0 +1,12 @@
+# Local-only artifacts
+node_modules/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
